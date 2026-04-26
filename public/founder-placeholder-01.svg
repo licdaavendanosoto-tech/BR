@@ -1,0 +1,16 @@
+<svg width="640" height="800" viewBox="0 0 640 800" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Black and white founder portrait placeholder</title>
+  <rect width="640" height="800" fill="#040f0f"/>
+  <path d="M0 0H640V800H0V0Z" fill="url(#g)"/>
+  <circle cx="320" cy="265" r="104" fill="#bebfc4"/>
+  <path d="M151 706C171 548 230 445 320 445C410 445 469 548 489 706H151Z" fill="#bebfc4"/>
+  <path d="M210 250C245 150 393 145 431 252C387 224 260 224 210 250Z" fill="#040f0f"/>
+  <path d="M112 94H528" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M112 706H528" stroke="#ffffff" stroke-opacity="0.12"/>
+  <defs>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(470 130) rotate(124) scale(654 523)">
+      <stop stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#040f0f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
